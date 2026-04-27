@@ -1,0 +1,55 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.androidproject.app-mergeDebugResources-29:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Fernando\\.gradle\\caches\\9.0.0\\transforms\\e27f338fec498cedd5b102b23c83b517\\transformed\\appcompat-1.6.1\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,124,193,263,337,413,472,543",
+                        "endColumns": "68,68,69,73,75,58,70,67",
+                        "endOffsets": "119,188,258,332,408,467,538,606"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Fernando\\.gradle\\caches\\9.0.0\\transforms\\693872d4339e4907b76c6f6e96167f53\\transformed\\material-1.11.0\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,10,11,12,13,14",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,115,185,256,328,386,444,553,617,673,732,795",
+                        "endLines": "2,3,4,5,6,7,9,10,11,12,13,17",
+                        "endColumns": "59,69,70,71,57,57,10,63,55,58,62,10",
+                        "endOffsets": "110,180,251,323,381,439,548,612,668,727,790,962"
+                    },
+                    "to": {
+                        "startLines": "13,14,15,16,17,18,19,21,22,23,27,28",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "741,801,871,942,1014,1072,1130,1239,1303,1359,1552,1615",
+                        "endLines": "13,14,15,16,17,18,20,21,22,23,27,31",
+                        "endColumns": "59,69,70,71,57,57,10,63,55,58,62,10",
+                        "endOffsets": "796,866,937,1009,1067,1125,1234,1298,1354,1413,1610,1782"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Fernando\\Downloads\\AndroidProject\\AndroidProject\\app\\src\\main\\res\\values-sw600dp\\dimens.xml",
+                    "from": {
+                        "startLines": "8,6,7,4,5,3",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "324,237,280,147,195,103",
+                        "endColumns": "42,42,43,47,41,43",
+                        "endOffsets": "362,275,319,190,232,142"
+                    },
+                    "to": {
+                        "startLines": "10,11,12,24,25,26",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "611,654,697,1418,1466,1508",
+                        "endColumns": "42,42,43,47,41,43",
+                        "endOffsets": "649,692,736,1461,1503,1547"
+                    }
+                }
+            ]
+        }
+    ]
+}

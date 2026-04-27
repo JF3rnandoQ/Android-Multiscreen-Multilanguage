@@ -1,0 +1,17 @@
+plugins {
+}
+
+    android {
+    namespace 'com.example.app'
+
+    defaultConfig {
+    minSdk 24
+
+      testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+      consumerProguardFiles "consumer-rules.pro"
+    }
+
+    }
+
+  dependencies {
+  }

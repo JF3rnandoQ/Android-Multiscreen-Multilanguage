@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">App with multi-language and multi-screen support</string>
+    <string name="app_name">Android Multiscreen</string>
+    <string name="language_changed">Language updated</string>
+    <string name="orientation_landscape">Landscape</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="screen_info_format">Size: %1$s  |  Orientation: %2$s\nDensity: %3$s (%4$d dpi)</string>
+    <string name="screen_info_title">📱 Screen Information</string>
+    <string name="screen_large">Large</string>
+    <string name="screen_normal">Normal</string>
+    <string name="screen_small">Small</string>
+    <string name="screen_unknown">Unknown</string>
+    <string name="screen_xlarge">Extra Large</string>
+    <string name="select_language">Language:</string>
+    <string name="welcome_message">Welcome to Android!</string>
+</resources>

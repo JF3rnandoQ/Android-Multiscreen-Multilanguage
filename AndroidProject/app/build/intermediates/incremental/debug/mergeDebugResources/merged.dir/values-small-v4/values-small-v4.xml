@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_corner">8dp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="card_padding">10dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_bottom">24dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_end">24dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_start">24dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_top">24dp</dimen>
+    <dimen name="text_description">11sp</dimen>
+    <dimen name="text_label">10sp</dimen>
+    <dimen name="text_welcome">16sp</dimen>
+</resources>

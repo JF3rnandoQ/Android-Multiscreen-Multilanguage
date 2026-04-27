@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    values/strings.xml — Español (idioma predeterminado)
+-->
+<resources>
+    <string name="app_name">Android Multiscreen</string>
+
+    <!-- Main UI strings -->
+    <string name="welcome_message">¡Bienvenido a Android!</string>
+    <string name="app_description">Aplicación con soporte multiidioma y múltiples pantallas</string>
+    <string name="select_language">Idioma:</string>
+    <string name="language_changed">Idioma actualizado</string>
+
+    <!-- Screen info -->
+    <string name="screen_info_title">📱 Información de Pantalla</string>
+    <string name="screen_info_format">Tamaño: %1$s  |  Orientación: %2$s\nDensidad: %3$s (%4$d dpi)</string>
+
+    <!-- Screen sizes -->
+    <string name="screen_small">Pequeña</string>
+    <string name="screen_normal">Normal</string>
+    <string name="screen_large">Grande</string>
+    <string name="screen_xlarge">Extra Grande</string>
+    <string name="screen_unknown">Desconocida</string>
+
+    <!-- Orientations -->
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Horizontal</string>
+</resources>

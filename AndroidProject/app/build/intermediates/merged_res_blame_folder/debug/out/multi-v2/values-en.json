@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.androidproject.app-mergeDebugResources-29:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Fernando\\Downloads\\AndroidProject\\AndroidProject\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "9,5,11,26,25,15,14,20,19,18,22,21,10,8",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "251,100,398,1020,962,554,486,783,734,687,884,830,344,187",
+                        "endColumns": "92,56,61,59,57,105,67,46,48,46,50,53,53,63",
+                        "endOffsets": "339,152,455,1075,1015,655,549,825,778,729,930,879,393,246"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,148,205,267,327,385,491,559,606,655,702,753,807,861",
+                        "endColumns": "92,56,61,59,57,105,67,46,48,46,50,53,53,63",
+                        "endOffsets": "143,200,262,322,380,486,554,601,650,697,748,802,856,920"
+                    }
+                }
+            ]
+        }
+    ]
+}

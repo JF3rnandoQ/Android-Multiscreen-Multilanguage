@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- values-sw720dp/dimens.xml — Tablets 10" -->
+<resources>
+    <dimen name="text_welcome">32sp</dimen>
+    <dimen name="text_description">18sp</dimen>
+    <dimen name="text_label">17sp</dimen>
+    <dimen name="card_margin">56dp</dimen>
+    <dimen name="card_padding">28dp</dimen>
+    <dimen name="card_corner">24dp</dimen>
+</resources>

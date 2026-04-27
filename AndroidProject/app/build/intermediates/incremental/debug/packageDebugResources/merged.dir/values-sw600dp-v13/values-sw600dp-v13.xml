@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_corner">20dp</dimen>
+    <dimen name="card_margin">40dp</dimen>
+    <dimen name="card_padding">24dp</dimen>
+    <dimen name="text_description">17sp</dimen>
+    <dimen name="text_label">16sp</dimen>
+    <dimen name="text_welcome">28sp</dimen>
+</resources>

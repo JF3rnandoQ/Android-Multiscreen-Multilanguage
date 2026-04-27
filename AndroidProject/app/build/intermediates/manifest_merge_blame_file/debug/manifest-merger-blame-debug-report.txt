@@ -1,0 +1,242 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.androidproject"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Support for multiple screen sizes -->
+12    <compatible-screens>
+12-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:26:5-48:26
+13
+14        <!-- small screens -->
+15        <screen
+15-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:28:9-75
+16            android:screenDensity="ldpi"
+16-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:28:44-72
+17            android:screenSize="small" />
+17-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:28:17-43
+18        <screen
+18-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:29:9-75
+19            android:screenDensity="mdpi"
+19-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:29:44-72
+20            android:screenSize="small" />
+20-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:29:17-43
+21        <screen
+21-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:30:9-75
+22            android:screenDensity="hdpi"
+22-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:30:44-72
+23            android:screenSize="small" />
+23-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:30:17-43
+24        <screen
+24-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:31:9-76
+25            android:screenDensity="xhdpi"
+25-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:31:44-73
+26            android:screenSize="small" />
+26-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:31:17-43
+27        <!-- normal screens -->
+28        <screen
+28-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:33:9-76
+29            android:screenDensity="ldpi"
+29-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:33:45-73
+30            android:screenSize="normal" />
+30-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:33:17-44
+31        <screen
+31-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:34:9-76
+32            android:screenDensity="mdpi"
+32-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:34:45-73
+33            android:screenSize="normal" />
+33-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:34:17-44
+34        <screen
+34-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:35:9-76
+35            android:screenDensity="hdpi"
+35-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:35:45-73
+36            android:screenSize="normal" />
+36-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:35:17-44
+37        <screen
+37-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:36:9-77
+38            android:screenDensity="xhdpi"
+38-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:36:45-74
+39            android:screenSize="normal" />
+39-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:36:17-44
+40        <screen
+40-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:37:9-78
+41            android:screenDensity="xxhdpi"
+41-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:37:45-75
+42            android:screenSize="normal" />
+42-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:37:17-44
+43        <!-- large screens -->
+44        <screen
+44-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:39:9-75
+45            android:screenDensity="ldpi"
+45-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:39:44-72
+46            android:screenSize="large" />
+46-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:39:17-43
+47        <screen
+47-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:40:9-75
+48            android:screenDensity="mdpi"
+48-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:40:44-72
+49            android:screenSize="large" />
+49-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:40:17-43
+50        <screen
+50-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:41:9-75
+51            android:screenDensity="hdpi"
+51-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:41:44-72
+52            android:screenSize="large" />
+52-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:41:17-43
+53        <screen
+53-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:42:9-76
+54            android:screenDensity="xhdpi"
+54-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:42:44-73
+55            android:screenSize="large" />
+55-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:42:17-43
+56        <!-- xlarge screens -->
+57        <screen
+57-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:44:9-76
+58            android:screenDensity="ldpi"
+58-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:44:45-73
+59            android:screenSize="xlarge" />
+59-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:44:17-44
+60        <screen
+60-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:45:9-76
+61            android:screenDensity="mdpi"
+61-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:45:45-73
+62            android:screenSize="xlarge" />
+62-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:45:17-44
+63        <screen
+63-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:46:9-76
+64            android:screenDensity="hdpi"
+64-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:46:45-73
+65            android:screenSize="xlarge" />
+65-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:46:17-44
+66        <screen
+66-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:47:9-77
+67            android:screenDensity="xhdpi"
+67-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:47:45-74
+68            android:screenSize="xlarge" />
+68-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:47:17-44
+69    </compatible-screens>
+70
+71    <permission
+71-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+72        android:name="com.example.androidproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+72-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+73        android:protectionLevel="signature" />
+73-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+74
+75    <uses-permission android:name="com.example.androidproject.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+75-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+75-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+76
+77    <application
+77-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:4:5-23:19
+78        android:allowBackup="true"
+78-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:5:9-35
+79        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+79-->[androidx.core:core:1.9.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\beeb8e3857f345e6aca1eada9515692f\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+80        android:debuggable="true"
+81        android:extractNativeLibs="true"
+82        android:icon="@mipmap/ic_launcher"
+82-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:6:9-43
+83        android:label="@string/app_name"
+83-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:7:9-41
+84        android:roundIcon="@mipmap/ic_launcher_round"
+84-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:8:9-54
+85        android:supportsRtl="true"
+85-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:9:9-35
+86        android:testOnly="true"
+87        android:theme="@style/Theme.AndroidProject" >
+87-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:10:9-52
+88        <activity
+88-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:12:9-21:20
+89            android:name="com.example.androidproject.MainActivity"
+89-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:13:13-41
+90            android:configChanges="orientation|screenSize|keyboardHidden"
+90-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:15:13-74
+91            android:exported="true"
+91-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:14:13-36
+92            android:screenOrientation="unspecified" >
+92-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:16:13-52
+93            <intent-filter>
+93-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:17:13-20:29
+94                <action android:name="android.intent.action.MAIN" />
+94-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:18:17-69
+94-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:18:25-66
+95
+96                <category android:name="android.intent.category.LAUNCHER" />
+96-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:19:17-77
+96-->C:\Users\Fernando\Downloads\AndroidProject\AndroidProject\app\src\main\AndroidManifest.xml:19:27-74
+97            </intent-filter>
+98        </activity>
+99
+100        <provider
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+101            android:name="androidx.startup.InitializationProvider"
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+102            android:authorities="com.example.androidproject.androidx-startup"
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+103            android:exported="false" >
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+104            <meta-data
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+106                android:value="androidx.startup" />
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\9ce754121e5a303acd83527d6c1fd308\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+107            <meta-data
+107-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\8ea893254b1eb4ec691a3771601d544a\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+108                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+108-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\8ea893254b1eb4ec691a3771601d544a\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+109                android:value="androidx.startup" />
+109-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\8ea893254b1eb4ec691a3771601d544a\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+110            <meta-data
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+112                android:value="androidx.startup" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+113        </provider>
+114
+115        <receiver
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+116            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+117            android:directBootAware="false"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+118            android:enabled="true"
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+119            android:exported="true"
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+120            android:permission="android.permission.DUMP" >
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+122                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+125                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+126            </intent-filter>
+127            <intent-filter>
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+128                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+129            </intent-filter>
+130            <intent-filter>
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+131                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Fernando\.gradle\caches\9.0.0\transforms\fa64fa54eb182ab51596f8c51f3947d6\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+132            </intent-filter>
+133        </receiver>
+134    </application>
+135
+136</manifest>

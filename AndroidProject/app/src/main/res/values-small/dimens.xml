@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- values-small/dimens.xml — Pantallas pequeñas -->
+<resources>
+    <dimen name="text_welcome">16sp</dimen>
+    <dimen name="text_description">11sp</dimen>
+    <dimen name="text_label">10sp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="card_padding">10dp</dimen>
+    <dimen name="card_corner">8dp</dimen>
+</resources>
